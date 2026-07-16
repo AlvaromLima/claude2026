@@ -1,0 +1,23 @@
+# Ambiente / segredos
+.env
+.env.*
+*.env
+
+# Uploads e temporários
+uploads/
+temp/
+
+# Logs
+*.log
+
+# Dependências
+vendor/
+node_modules/
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
